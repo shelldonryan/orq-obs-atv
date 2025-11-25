@@ -1,0 +1,18 @@
+{
+	"ulid": "01KAVHK3YD3SQEMZ1T4TVY94FE",
+	"minTime": 1763856002785,
+	"maxTime": 1763863200000,
+	"stats": {
+		"numSamples": 188775,
+		"numFloatSamples": 188775,
+		"numSeries": 1030,
+		"numChunks": 2233
+	},
+	"compaction": {
+		"level": 1,
+		"sources": [
+			"01KAVHK3YD3SQEMZ1T4TVY94FE"
+		]
+	},
+	"version": 1
+}

@@ -1,0 +1,18 @@
+{
+	"ulid": "01KAYC1BYXQ282KMV2G0VTEM9R",
+	"minTime": 1764008496744,
+	"maxTime": 1764014400000,
+	"stats": {
+		"numSamples": 406511,
+		"numFloatSamples": 406511,
+		"numSeries": 960,
+		"numChunks": 3132
+	},
+	"compaction": {
+		"level": 1,
+		"sources": [
+			"01KAYC1BYXQ282KMV2G0VTEM9R"
+		]
+	},
+	"version": 1
+}

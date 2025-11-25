@@ -1,0 +1,18 @@
+{
+	"ulid": "01KAYC1C8NB63V74EGM0EPEY46",
+	"minTime": 1764014402671,
+	"maxTime": 1764021600000,
+	"stats": {
+		"numSamples": 89275,
+		"numFloatSamples": 89275,
+		"numSeries": 983,
+		"numChunks": 1156
+	},
+	"compaction": {
+		"level": 1,
+		"sources": [
+			"01KAYC1C8NB63V74EGM0EPEY46"
+		]
+	},
+	"version": 1
+}
